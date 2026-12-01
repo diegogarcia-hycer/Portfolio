@@ -1,0 +1,528 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #e8e8e8;
+  color: #2a2a2a;
+  font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 300;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+}
+
+.menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 4vw;
+  background: rgba(232, 232, 232, 0.7);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.menu_paginas {
+  display: flex;
+  align-items: center;
+}
+
+.menu_paginas img {
+  width: 34px;
+  height: 34px;
+  margin-right: 12px;
+  filter: brightness(0);
+}
+
+.menu_paginas span {
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 3px;
+}
+
+.menu ul {
+  display: flex;
+  list-style: none;
+}
+
+.menu li {
+  margin-left: 40px;
+}
+
+.menu li a {
+  font-size: 14px;
+  letter-spacing: 3px;
+  color: #555;
+}
+
+.menu li a.activo {
+  font-weight: 450;
+  color: #2a2a2a;
+}
+
+.intro {
+  min-height: 100vh;
+  padding: 130px 0 80px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.intro_texto {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.texto_azul {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 30px;
+  font-weight: 400;
+  letter-spacing: 8px;
+  color: #0a4fb4;
+}
+
+.logo_azul {
+  width: 70px;
+  height: 70px;
+  margin-right: 20px;
+  overflow: hidden;
+}
+
+.logo_azul img {
+  width: 70px;
+  height: 70px;
+  transform: translateX(-70px);
+  filter: drop-shadow(70px 0 0 #0a4fb4);
+}
+
+.intro h1 {
+  font-family: Anton, Impact, sans-serif;
+  font-weight: normal;
+  font-size: 12vw;
+  letter-spacing: 1px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.intro_fotos {
+  position: absolute;
+  top: 75px;
+  left: 52%;
+  width: 20vw;
+}
+
+.yo {
+  position: relative;
+  z-index: 2;
+  width: 20vw;
+}
+
+.yo, .firma {
+  transition: transform 0.3s;
+}
+
+.yo:hover, .firma:hover {
+  transform: scale(1.05);
+}
+
+.firma {
+  position: absolute;
+  z-index: 1;
+  width: 35vw;
+  left: -22vw;
+  bottom: -6vw;
+  opacity: 0.6;
+}
+
+
+section {
+  padding: 80px 0;
+  text-align: center;
+  scroll-margin-top: 60px;
+}
+
+h2 {
+  margin-bottom: 50px;
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 8px;
+}
+
+h3 {
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: 4px;
+  color: #8a8a8a;
+}
+
+.cuadricula img, .fila img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s;
+}
+
+.cuadricula img:hover, .fila img:hover {
+  transform: scale(1.05);
+}
+
+.cuadricula {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: 56vw;
+  margin: 0 auto;
+}
+
+.cuadricula a {
+  width: 27vw;
+  margin-bottom: 2vw;
+}
+
+.fila {
+  display: flex;
+  justify-content: space-between;
+  width: 56vw;
+  margin: 30px auto 195px;
+}
+
+.fila a {
+  width: 17vw;
+}
+
+.aviso {
+  margin-top: 20px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: #555;
+}
+
+.texto {
+  width: 56vw;
+  margin: 0 auto 25px;
+  font-size: 16px;
+  line-height: 30px;
+  letter-spacing: 2px;
+  text-align: justify;
+  color: #555;
+}
+
+#about_me h3 {
+  margin-top: 60px;
+  margin-bottom: 25px;
+}
+
+.logos {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.logos img {
+  width: 80px;
+  height: 80px;
+  margin: 0 15px;
+}
+
+footer {
+  padding: 80px 0;
+  text-align: center;
+  background: #7a7a7a;
+  color: #d4d4d4;
+  scroll-margin-top: 60px;
+}
+
+form {
+  width: 36vw;
+  margin: 0 auto;
+  padding: 25px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+input, textarea {
+  display: block;
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 15px;
+  border: none;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.3);
+  color: #333;
+  font-family: inherit;
+  font-weight: 300;
+  font-size: 16px;
+}
+
+textarea {
+  height: 130px;
+  resize: none;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 14px;
+  font-family: inherit;
+  background: #0a4fb4;
+  color: #ffffff;
+  font-size: 14px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.contacto {
+  margin-top: 60px;
+  line-height: 30px;
+  letter-spacing: 2px;
+}
+
+.ig {
+  width: 50px;
+  height: 50px;
+  margin: 25px auto 0;
+  filter: grayscale(1) brightness(0.7);
+}
+
+@media (max-width: 798px) {
+  .menu_paginas span {
+    font-size: 13px;
+    letter-spacing: 2px;
+  }
+
+  .menu li {
+    margin-left: 22px;
+  }
+
+  .menu li a {
+    font-size: 13px;
+    letter-spacing: 2px;
+  }
+
+  .intro {
+    min-height: auto;
+    padding-top: 110px;
+    padding-bottom: 30vw;
+  }
+
+  .texto_azul {
+    font-size: 20px;
+    letter-spacing: 5px;
+  }
+
+  .logo_azul {
+    width: 50px;
+    height: 50px;
+    margin-right: 14px;
+  }
+
+  .logo_azul img {
+    width: 50px;
+    height: 50px;
+    transform: translateX(-50px);
+    filter: drop-shadow(50px 0 0 #0a4fb4);
+  }
+
+  .intro h1 {
+    font-size: 18vw;
+  }
+
+  .intro_fotos {
+    top: 55px;
+    width: 26vw;
+  }
+
+  .yo {
+    width: 26vw;
+  }
+
+  .firma {
+    width: 36vw;
+    left: -26vw;
+  }
+
+  .cuadricula {
+    width: 80vw;
+  }
+
+  .cuadricula a {
+    width: 39vw;
+    margin-bottom: 2vw;
+  }
+
+  .fila {
+    width: 80vw;
+  }
+
+  .fila a {
+    width: 25vw;
+  }
+
+  .texto {
+    width: 80vw;
+  }
+
+  form {
+    width: 60vw;
+  }
+}
+
+@media (max-width: 480px) {
+  .menu {
+    height: 80px;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 2vw;
+  }
+
+  .menu_paginas img {
+    width: 26px;
+    height: 26px;
+    margin-right: 8px;
+  }
+
+  .menu_paginas span {
+    font-size: 12px;
+  }
+
+  .menu ul {
+    margin-top: 10px;
+  }
+
+  .menu li {
+    margin: 0 8px;
+  }
+
+  .menu li a {
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+
+  .intro {
+    padding-top: 130px;
+    padding-bottom: 55vw;
+  }
+
+  .texto_azul {
+    font-size: 16px;
+    letter-spacing: 3px;
+  }
+
+  .logo_azul {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+  }
+
+  .logo_azul img {
+    width: 40px;
+    height: 40px;
+    transform: translateX(-40px);
+    filter: drop-shadow(40px 0 0 #0a4fb4);
+  }
+
+  .intro h1 {
+    font-size: 20vw;
+  }
+
+  .intro_fotos {
+    top: 45px;
+    left: 50%;
+    width: 44vw;
+  }
+
+  .yo {
+    width: 44vw;
+  }
+
+  .firma {
+    width: 60vw;
+    left: -40vw;
+    bottom: 3vw;
+  }
+
+  section {
+    padding: 60px 0;
+    scroll-margin-top: 80px;
+  }
+
+  footer {
+    scroll-margin-top: 80px;
+  }
+
+  h2 {
+    font-size: 22px;
+    letter-spacing: 5px;
+  }
+
+  .cuadricula {
+    width: 80vw;
+  }
+
+  .cuadricula a {
+    width: 80vw;
+    margin-bottom: 5vw;
+  }
+
+  .fila {
+    width: 90vw;
+    margin-bottom: 135px;
+  }
+
+  .fila a {
+    width: 28vw;
+  }
+
+  .fila img {
+    border-radius: 10px;
+  }
+
+  h3 {
+    font-size: 18px;
+    letter-spacing: 3px;
+  }
+
+  .texto {
+    width: 86vw;
+    font-size: 15px;
+    line-height: 28px;
+    letter-spacing: 1px;
+    text-align: left;
+  }
+
+  .logos img {
+    width: 52px;
+    height: 52px;
+    margin: 0 5px;
+  }
+
+  form {
+    width: 80vw;
+    padding: 18px;
+  }
+}

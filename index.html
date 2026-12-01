@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PORTFOLIO DIEGO</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&display=swap">
+<link rel="stylesheet" href="SCRIPTS/jquery.fancybox.min.css">
+<link rel="stylesheet" href="portfolio_css.css">
+</head>
+<body>
+
+<nav class="menu">
+  <div class="menu_paginas">
+    <img src="IMG/LOGOS/HYCER.png" alt="HYCER logo">
+    <span>DIEGO GARCÍA</span>
+  </div>
+  <ul>
+    <li><a href="#home">HOME</a></li>
+    <li><a href="#projects">PROJECTS</a></li>
+    <li><a href="#about_me">ABOUT ME</a></li>
+    <li><a href="#contact">CONTACT</a></li>
+  </ul>
+</nav>
+
+<header class="intro" id="home">
+  <div class="intro_texto">
+    <div class="texto_azul">
+      <div class="logo_azul"><img src="IMG/LOGOS/HYCER.png" alt="HYCER logo"></div>
+      <span>DIEGO GARCÍA</span>
+    </div>
+    <h1>PORTFOLIO</h1>
+    <div class="intro_fotos">
+      <img class="firma" src="IMG/firma.png">
+      <img class="yo" src="IMG/yo.png" alt="Diego García">
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section id="projects">
+    <h2>3D PROJECTS</h2>
+    <div class="cuadricula">
+      <a href="IMG/3D/1.jpg" data-fancybox="3d"><img src="IMG/3D/1.jpg" alt="3D render of a Formula 1 car"></a>
+      <a href="IMG/3D/2.jpg" data-fancybox="3d"><img src="IMG/3D/2.jpg" alt="3D isometric bedroom"></a>
+      <a href="IMG/3D/3.jpg" data-fancybox="3d"><img src="IMG/3D/3.jpg" alt="3D robot character"></a>
+      <a href="IMG/3D/4.jpg" data-fancybox="3d"><img src="IMG/3D/4.jpg" alt="3D desk lamp"></a>
+    </div>
+    <p class="aviso">Click on any image to view it in full screen.</p>
+  </section>
+
+
+  <section>
+    <h2>PHOTOGRAPHY</h2>
+
+    <h3>Capital of an Empire</h3>
+    <div class="fila">
+      <a href="IMG/FOTOGRAFIA/4.jpg" data-fancybox="roma"><img src="IMG/FOTOGRAFIA/4.jpg" alt="Rome"></a>
+      <a href="IMG/FOTOGRAFIA/5.jpg" data-fancybox="roma"><img src="IMG/FOTOGRAFIA/5.jpg" alt="Rome"></a>
+      <a href="IMG/FOTOGRAFIA/6.jpg" data-fancybox="roma"><img src="IMG/FOTOGRAFIA/6.jpg" alt="Rome"></a>
+    </div>
+
+    <h3>The City of London</h3>
+    <div class="fila">
+      <a href="IMG/FOTOGRAFIA/7.jpg" data-fancybox="londres"><img src="IMG/FOTOGRAFIA/7.jpg" alt="London"></a>
+      <a href="IMG/FOTOGRAFIA/8.jpg" data-fancybox="londres"><img src="IMG/FOTOGRAFIA/8.jpg" alt="London"></a>
+      <a href="IMG/FOTOGRAFIA/9.jpg" data-fancybox="londres"><img src="IMG/FOTOGRAFIA/9.jpg" alt="London"></a>
+    </div>
+
+    <h3>Art on Wheels</h3>
+    <div class="fila">
+      <a href="IMG/FOTOGRAFIA/1.jpg" data-fancybox="coches"><img src="IMG/FOTOGRAFIA/1.jpg" alt="Sports car"></a>
+      <a href="IMG/FOTOGRAFIA/2.jpg" data-fancybox="coches"><img src="IMG/FOTOGRAFIA/2.jpg" alt="Green sports car"></a>
+      <a href="IMG/FOTOGRAFIA/3.jpg" data-fancybox="coches"><img src="IMG/FOTOGRAFIA/3.jpg" alt="Yellow sports car"></a>
+    </div>
+
+    <p class="aviso">Click on any image to view it in full screen.</p>
+  </section>
+
+  <section id="about_me">
+    <h2>ABOUT ME</h2>
+    <p class="texto">My name is Diego, I am a 20 year old guy who loves 3D design and entrepreneurship. I am a very active, independent and adventurous person who always needs to be doing something, and that has made me do things such as traveling alone or with random people, working in the US, trying to set up new projects, etc.</p>
+    <p class="texto">I love meeting people, learning new things and having new experiences that make me improve in my professional and personal growth.</p>
+
+    <h3>SOFTWARES</h3>
+    <p class="texto">I'm comfortable using Blender, Adobe Premiere, Lightroom and Photoshop, and on my own, I have learned to use other programs such as 3D printing software and DaVinci Resolve. Over the last few months, I have started learning Adobe After Effects, Unity and Unreal Engine. However, I am always eager to learn new tools and software.</p>
+
+    <div class="logos">
+      <img src="IMG/LOGOS/1.png" alt="Blender">
+      <img src="IMG/LOGOS/2.png" alt="Adobe Premiere">
+      <img src="IMG/LOGOS/3.png" alt="Adobe Photoshop">
+      <img src="IMG/LOGOS/4.png" alt="Adobe Lightroom">
+      <img src="IMG/LOGOS/5.png" alt="DaVinci Resolve">
+    </div>
+  </section>
+
+</main>
+
+<footer id="contact">
+  <h2>CONTACT</h2>
+
+ 
+  <form onsubmit="return false">
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email">
+    <textarea placeholder="Message"></textarea>
+    <button type="submit">Send</button>
+  </form>
+
+  <div class="contacto">
+    <p>Diego García Guisado</p>
+    <p>Seville, Spain</p>
+    <p>diegogargui06@gmail.com</p>
+    <p>+34 642019685</p>
+    <a href="https://www.instagram.com/accounts/login/" target="_blank"><img class="ig" src="IMG/LOGOS/IG.png" alt="Instagram"></a>
+  </div>
+</footer>
+
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="SCRIPTS/jquery.fancybox.min.js"></script>
+<script>
+  $.fancybox.defaults.loop = true;
+
+  $(window).on('scroll', function () {
+    var ids = ['home', 'projects', 'about_me', 'contact'];
+    var actual = 'home';
+    var posicion = $(window).scrollTop() + 100;
+
+    for (var i = 0; i < ids.length; i++) {
+      if ($('#' + ids[i]).offset().top <= posicion) {
+        actual = ids[i];
+      }
+    }
+
+    if ($(window).scrollTop() + $(window).height() >= $(document).height() - 5) {
+      actual = 'contact';
+    }
+
+    $('.menu li a').removeClass('activo');
+    $('.menu li a[href="#' + actual + '"]').addClass('activo');
+  });
+
+  $(window).trigger('scroll');
+</script>
+
+</body>
+</html>
